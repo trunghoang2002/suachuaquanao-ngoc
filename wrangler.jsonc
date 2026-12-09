@@ -3,7 +3,7 @@
   "name": "suachuaquanao-ngoc",
   "compatibility_date": "2026-12-09",
   "assets": {
-    "directory": "./"
+    "directory": "./public"
   },
   "previews": {}
 }
